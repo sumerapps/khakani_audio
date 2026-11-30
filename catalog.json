@@ -1,4 +1,391 @@
 {
   "version": 1,
-  "poems": []
+  "reciterName": "محمد باقر الخاقاني",
+  "baseAudioUrl": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/",
+  "poems": [
+    {
+      "id": 11,
+      "title": "افتح عيون القلب",
+      "fileName": "11.m4a",
+      "durationMs": 371000,
+      "sizeBytes": 2229571,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/11.m4a"
+    },
+    {
+      "id": 12,
+      "title": "من عفت الخيم",
+      "fileName": "12.m4a",
+      "durationMs": 716000,
+      "sizeBytes": 4367875,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/12.m4a"
+    },
+    {
+      "id": 13,
+      "title": "إني دخيلك يا حسين ( الحب أنت )",
+      "fileName": "13.m4a",
+      "durationMs": 460000,
+      "sizeBytes": 2845749,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/13.m4a"
+    },
+    {
+      "id": 14,
+      "title": "يهالعالم",
+      "fileName": "14.m4a",
+      "durationMs": 443000,
+      "sizeBytes": 2706859,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/14.m4a"
+    },
+    {
+      "id": 15,
+      "title": "جروح العاشر",
+      "fileName": "15.m4a",
+      "durationMs": 815000,
+      "sizeBytes": 5007325,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/15.m4a"
+    },
+    {
+      "id": 16,
+      "title": "واسي الظعن",
+      "fileName": "16.m4a",
+      "durationMs": 638000,
+      "sizeBytes": 3886225,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/16.m4a"
+    },
+    {
+      "id": 17,
+      "title": "وطن حبك",
+      "fileName": "17.m4a",
+      "durationMs": 849000,
+      "sizeBytes": 5198046,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/17.m4a"
+    },
+    {
+      "id": 18,
+      "title": "كفيلي شوف",
+      "fileName": "18.m4a",
+      "durationMs": 280000,
+      "sizeBytes": 1712559,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/18.m4a"
+    },
+    {
+      "id": 19,
+      "title": "لا أحب الآفلين",
+      "fileName": "19.m4a",
+      "durationMs": 756000,
+      "sizeBytes": 4655230,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/19.m4a"
+    },
+    {
+      "id": 20,
+      "title": "يا أسماء ١",
+      "fileName": "20.m4a",
+      "durationMs": 738000,
+      "sizeBytes": 4550151,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/20.m4a"
+    },
+    {
+      "id": 21,
+      "title": "قصة أم البنين",
+      "fileName": "21.m4a",
+      "durationMs": 1055000,
+      "sizeBytes": 6449245,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/21.m4a"
+    },
+    {
+      "id": 22,
+      "title": "مذموم صبري",
+      "fileName": "22.m4a",
+      "durationMs": 544000,
+      "sizeBytes": 3330067,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/22.m4a"
+    },
+    {
+      "id": 23,
+      "title": "ننطيها حقها",
+      "fileName": "23.m4a",
+      "durationMs": 731000,
+      "sizeBytes": 4548552,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/23.m4a"
+    },
+    {
+      "id": 24,
+      "title": "رب امامي وربي",
+      "fileName": "24.m4a",
+      "durationMs": 753000,
+      "sizeBytes": 4678946,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/24.m4a"
+    },
+    {
+      "id": 25,
+      "title": "وهل الدين إلا الحب",
+      "fileName": "25.m4a",
+      "durationMs": 422000,
+      "sizeBytes": 2467066,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/25.m4a"
+    },
+    {
+      "id": 26,
+      "title": "حديث الخوذة",
+      "fileName": "26.m4a",
+      "durationMs": 579000,
+      "sizeBytes": 3567891,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/26.m4a"
+    },
+    {
+      "id": 27,
+      "title": "علي وفاطمة",
+      "fileName": "27.m4a",
+      "durationMs": 496000,
+      "sizeBytes": 3061806,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/27.m4a"
+    },
+    {
+      "id": 28,
+      "title": "قصة العطش",
+      "fileName": "28.m4a",
+      "durationMs": 1242000,
+      "sizeBytes": 7659923,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/28.m4a"
+    },
+    {
+      "id": 29,
+      "title": "عادتك الاحسان",
+      "fileName": "29.m4a",
+      "durationMs": 704000,
+      "sizeBytes": 4342966,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/29.m4a"
+    },
+    {
+      "id": 30,
+      "title": "فليبك الباكون (حرامات)",
+      "fileName": "30.m4a",
+      "durationMs": 633000,
+      "sizeBytes": 3945838,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/30.m4a"
+    },
+    {
+      "id": 31,
+      "title": "حيهم يا جرحي",
+      "fileName": "31.m4a",
+      "durationMs": 694000,
+      "sizeBytes": 4331905,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/31.m4a"
+    },
+    {
+      "id": 32,
+      "title": "وانا امامي علي",
+      "fileName": "32.m4a",
+      "durationMs": 870000,
+      "sizeBytes": 5380775,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/32.m4a"
+    },
+    {
+      "id": 33,
+      "title": "يا اسماء ٣",
+      "fileName": "33.m4a",
+      "durationMs": 709000,
+      "sizeBytes": 4409229,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/33.m4a"
+    },
+    {
+      "id": 34,
+      "title": "جرح القلب",
+      "fileName": "34.m4a",
+      "durationMs": 795000,
+      "sizeBytes": 4885813,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/34.m4a"
+    },
+    {
+      "id": 35,
+      "title": "كرم الزهراء",
+      "fileName": "35.m4a",
+      "durationMs": 729000,
+      "sizeBytes": 4461452,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/35.m4a"
+    },
+    {
+      "id": 36,
+      "title": "وين أهلنه",
+      "fileName": "36.m4a",
+      "durationMs": 881000,
+      "sizeBytes": 5416595,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/36.m4a"
+    },
+    {
+      "id": 37,
+      "title": "عرسك ما دام (بندريه)",
+      "fileName": "37.m4a",
+      "durationMs": 641000,
+      "sizeBytes": 3932684,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/37.m4a"
+    },
+    {
+      "id": 38,
+      "title": "سود الليالي",
+      "fileName": "38.m4a",
+      "durationMs": 624000,
+      "sizeBytes": 3774782,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/38.m4a"
+    },
+    {
+      "id": 39,
+      "title": "فرحة غديرية",
+      "fileName": "39.m4a",
+      "durationMs": 275000,
+      "sizeBytes": 1636952,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/39.m4a"
+    },
+    {
+      "id": 40,
+      "title": "حنين المشاعر",
+      "fileName": "40.m4a",
+      "durationMs": 669000,
+      "sizeBytes": 4081585,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/40.m4a"
+    },
+    {
+      "id": 41,
+      "title": "مرثية الله",
+      "fileName": "41.m4a",
+      "durationMs": 422000,
+      "sizeBytes": 2558634,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/41.m4a"
+    },
+    {
+      "id": 42,
+      "title": "يا أسماء ٢",
+      "fileName": "42.m4a",
+      "durationMs": 787000,
+      "sizeBytes": 4882212,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/42.m4a"
+    },
+    {
+      "id": 43,
+      "title": "مجنون عيونك",
+      "fileName": "43.m4a",
+      "durationMs": 636000,
+      "sizeBytes": 3918399,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/43.m4a"
+    },
+    {
+      "id": 44,
+      "title": "شكرا حبيبي يا حسين",
+      "fileName": "44.m4a",
+      "durationMs": 831000,
+      "sizeBytes": 5107655,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/44.m4a"
+    },
+    {
+      "id": 45,
+      "title": "الأذان الأخير",
+      "fileName": "45.m4a",
+      "durationMs": 688000,
+      "sizeBytes": 4200349,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/45.m4a"
+    },
+    {
+      "id": 46,
+      "title": "قصة الأكبر",
+      "fileName": "46.m4a",
+      "durationMs": 1223000,
+      "sizeBytes": 7483954,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/46.m4a"
+    },
+    {
+      "id": 47,
+      "title": "عيد الغدير",
+      "fileName": "47.m4a",
+      "durationMs": 401000,
+      "sizeBytes": 2492445,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/47.m4a"
+    },
+    {
+      "id": 48,
+      "title": "كل المخيم يا كمر",
+      "fileName": "48.m4a",
+      "durationMs": 796000,
+      "sizeBytes": 4907671,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/48.m4a"
+    },
+    {
+      "id": 49,
+      "title": "أجيبوا داعي الله",
+      "fileName": "49.m4a",
+      "durationMs": 530000,
+      "sizeBytes": 3234036,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/49.m4a"
+    },
+    {
+      "id": 50,
+      "title": "يبني علي",
+      "fileName": "50.m4a",
+      "durationMs": 797000,
+      "sizeBytes": 4970138,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/50.m4a"
+    },
+    {
+      "id": 51,
+      "title": "أشكيلك الحال",
+      "fileName": "51.m4a",
+      "durationMs": 710000,
+      "sizeBytes": 4302819,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/51.m4a"
+    },
+    {
+      "id": 52,
+      "title": "وداعا علي",
+      "fileName": "52.m4a",
+      "durationMs": 686000,
+      "sizeBytes": 4140519,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/52.m4a"
+    },
+    {
+      "id": 53,
+      "title": "بحب الحسين",
+      "fileName": "53.m4a",
+      "durationMs": 682000,
+      "sizeBytes": 4232219,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/53.m4a"
+    },
+    {
+      "id": 54,
+      "title": "آية للسائلين",
+      "fileName": "54.m4a",
+      "durationMs": 462000,
+      "sizeBytes": 2824396,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/54.m4a"
+    },
+    {
+      "id": 55,
+      "title": "ليلة وبعدها وين",
+      "fileName": "55.m4a",
+      "durationMs": 586000,
+      "sizeBytes": 3591041,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/55.m4a"
+    },
+    {
+      "id": 56,
+      "title": "يا مالك الحر والعبد",
+      "fileName": "56.m4a",
+      "durationMs": 822000,
+      "sizeBytes": 5031715,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/56.m4a"
+    },
+    {
+      "id": 57,
+      "title": "غرامك جذبني",
+      "fileName": "57.m4a",
+      "durationMs": 713000,
+      "sizeBytes": 4382243,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/57.m4a"
+    },
+    {
+      "id": 58,
+      "title": "بظعوني مشيت",
+      "fileName": "58.m4a",
+      "durationMs": 833000,
+      "sizeBytes": 5114407,
+      "url": "https://raw.githubusercontent.com/sumerapps/khakani_audio/main/audio/58.m4a"
+    }
+  ]
 }
